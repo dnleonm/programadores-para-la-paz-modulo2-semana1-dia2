@@ -1,8 +1,8 @@
 Análisis de mensaje comunitario – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
+Nombre del estudiante: Nicolas León
 Fecha:
-Nombre de la rama:
+Nombre de la rama: nicolas_leon
 
 Lee el aviso mostrado por el servidor y responde.
 
@@ -12,19 +12,24 @@ Aviso base:
 1. ¿El mensaje es claro?
 
 Respuesta:
+Sí, el mensaje es claro porque explica de forma sencilla qué acciones debe realizar una persona antes de compartir información.
 
 2. ¿El mensaje ayuda a prevenir desinformación?
 
 Respuesta:
+Sí, porque invita a revisar la fuente y confirmar la fecha antes de publicar o compartir contenido.
 
 3. ¿Qué le agregarías para hacerlo más útil para una comunidad?
 
 Respuesta:
+Le agregaría la importancia de compartir información verificada y evitar difundir mensajes ofensivos o falsos.
 
 4. ¿Qué riesgo existe si una plataforma publica avisos confusos?
 
 Respuesta:
+Puede generar desinformación, malos entendidos y pérdida de confianza dentro de la comunidad.
 
 5. Escribe una versión mejorada del aviso comunitario:
 
 Respuesta:
+"Verifica siempre la fuente, confirma la fecha de la información y utiliza un lenguaje claro y respetuoso para fortalecer la confianza y la convivencia digital en la comunidad."

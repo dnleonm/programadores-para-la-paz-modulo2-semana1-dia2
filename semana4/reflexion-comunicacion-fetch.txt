@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital y fetch – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Nicolás León Martínez
+Fecha: 12/05/2026
+Nombre de la rama: nicolas_leon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,7 @@ En tu respuesta menciona al menos dos de estas ideas:
 - prevención de desinformación
 - cultura de paz
 
-Respuesta:
+Respuesta: Una plataforma comunitaria necesita consultar información del servidor para garantizar el acceso a la información actualizada y mantener una comunicación clara.
+También debe recibir propuestas desde la web para fortalecer la participación ciudadana.
+Esto ayuda a construir confianza comunitaria, ya que la información es transparente.
+Además, contribuye a prevenir la desinformación y fomenta una cultura de paz basada en el diálogo.
